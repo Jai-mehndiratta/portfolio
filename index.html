@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jai Mehndiratta | Portfolio</title>
+    <link rel="icon" type="image/jpg" href="assets/logo.jpg">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="nav-left">
+        <span class="logo">Jai</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- HERO -->
+      <section id="home" class="section hero">
+        <div class="hero-content">
+          <p class="hero-tag">Full-Stack Developer in the making · SRite</p>
+          <h1>Hey, I'm <span class="accent">Jai Mehndiratta</span></h1>
+          <h2 class="hero-typing">
+            <span id="typing-text"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-subtext">
+            I’m learning to build fast, modern, and scalable web experiences —
+            from clean UIs to interactive logic and full-stack projects.
+          </p>
+          <div class="hero-actions">
+            <button id="cta" class="btn-primary">View My Work</button>
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=mendiratta.jai12@gmail.com"
+              class="btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Email Me
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <!-- Replace jai.jpg with your real image name inside assets/ -->
+          <img
+            src="assets/jai.jpeg"
+            alt="Photo of Jai Mehndiratta"
+            class="hero-img"
+          />
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">
+          Things I’ve built while learning the web.
+        </p>
+
+        <div class="project-grid">
+          <a
+            href="https://jaicalculator.netlify.app/"
+            class="project-card"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="project-badge">JavaScript</div>
+            <h3>Calculator App</h3>
+            <p>
+              A keyboard-friendly calculator with delete, clear, and operator
+              styling — built with clean vanilla JS, HTML, and CSS.
+            </p>
+            <span class="project-link">Open project →</span>
+          </a>
+
+          <a
+            href="https://jai-to-do-list.netlify.app/"
+            class="project-card"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="project-badge">JavaScript · localStorage</div>
+            <h3>To-Do List App</h3>
+            <p>
+              A modern to-do app with localStorage, delete, and completion
+              toggle — your tasks survive refresh and deploy.
+            </p>
+            <span class="project-link">Open project →</span>
+          </a>
+
+          <div class="project-card project-card-disabled">
+            <div class="project-badge">Coming Soon</div>
+            <h3>More Incoming...</h3>
+            <p>
+              I’m actively learning React, Next.js, and full-stack tools. More
+              projects will show up here as I keep shipping.
+            </p>
+            <span class="project-link">Building in public…</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-card glass">
+            <h3>Who I Am</h3>
+            <p>
+              I’m Jai, a student and developer who enjoys breaking complex
+              things into clean, working code. I like building real projects
+              instead of just tutorial hell.
+            </p>
+          </div>
+          <div class="about-card glass">
+            <h3>Background</h3>
+            <p>
+              Currently pursuing dual degrees and actively learning full-stack
+              development. I’m also part of <strong>SRite</strong>, where I get
+              exposed to tech, people, and opportunities to build.
+            </p>
+          </div>
+          <div class="about-card glass">
+            <h3>What I’m Learning</h3>
+            <p>
+              HTML, CSS, JavaScript, project structuring, and deployment — with
+              plans to move into React, Next.js, and the MERN stack as my
+              foundations get stronger.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-card glass">
+          <p>Want to collaborate, discuss an idea, or just talk dev?</p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:mendiratta.jai12@gmail.com"
+              >mendiratta.jai12@gmail.com</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
